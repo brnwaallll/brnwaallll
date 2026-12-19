@@ -28,12 +28,12 @@
 <picture>
 <source media="(prefers-color-scheme: dark)" srcset="profile/cards/stats-dark.svg">
 <source media="(prefers-color-scheme: light)" srcset="profile/cards/stats-light.svg">
-<img src="profile/cards/stats-light.svg" alt="GitHub stats are awaiting GitHub token / sync. Run profile/fetch.mjs with GITHUB_TOKEN." width="49%">
+<img src="profile/cards/stats-light.svg" alt="GitHub stats: 1 commits, 0 PRs, 0 issues, 0 stars, 2 repos." width="49%">
 </picture>
 <picture>
 <source media="(prefers-color-scheme: dark)" srcset="profile/cards/languages-dark.svg">
 <source media="(prefers-color-scheme: light)" srcset="profile/cards/languages-light.svg">
-<img src="profile/cards/languages-light.svg" alt="Languages are awaiting GitHub token / sync. Run profile/fetch.mjs with GITHUB_TOKEN." width="49%">
+<img src="profile/cards/languages-light.svg" alt="Languages: JavaScript 60%, HTML 28%, CSS 11%, TypeScript 1%." width="49%">
 </picture>
 </p>
 
@@ -41,7 +41,7 @@
 <picture>
 <source media="(prefers-color-scheme: dark)" srcset="profile/cards/streak-dark.svg">
 <source media="(prefers-color-scheme: light)" srcset="profile/cards/streak-light.svg">
-<img src="profile/cards/streak-light.svg" alt="Contribution calendar is awaiting GitHub token / sync. Run profile/fetch.mjs with GITHUB_TOKEN." width="100%">
+<img src="profile/cards/streak-light.svg" alt="Contribution calendar: 4 contributions in the last year. Current streak: 1 days. Longest streak: 1 days." width="100%">
 </picture>
 </p>
 
