@@ -1,0 +1,144 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Profile cards preview - JEET</title>
+<style>
+:root { color-scheme: light; }
+* { box-sizing: border-box; }
+body { margin: 0; font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif; background: #e8e8ea; color: #1f2328; }
+.bar { position: sticky; top: 0; z-index: 5; display: flex; flex-wrap: wrap; gap: 16px; align-items: center; justify-content: space-between; padding: 12px 24px; background: #161b22; color: #f0f6fc; box-shadow: 0 2px 10px rgba(0, 0, 0, .28); }
+.bar h1 { font-size: 16px; margin: 0 0 2px; font-weight: 600; }
+.bar p { margin: 0; font-size: 12px; opacity: .75; }
+.controls { display: flex; gap: 6px; }
+.controls button { font: inherit; font-size: 13px; padding: 6px 14px; border-radius: 8px; border: 1px solid #30363d; background: #21262d; color: #f0f6fc; cursor: pointer; }
+.controls button[aria-pressed="true"] { background: #52525B; border-color: #52525B; }
+.stage { display: flex; gap: 28px; padding: 24px; align-items: flex-start; overflow-x: auto; }
+.pane { flex: 0 0 auto; }
+.pane-label { font-size: 12px; letter-spacing: .08em; text-transform: uppercase; margin: 0 0 8px 4px; color: #52525B; }
+.pane.dark .pane-label { color: #a1a1aa; }
+.readme { width: 860px; padding: 24px 0; border-radius: 10px; border: 1px solid #d0d7de; background: #ffffff; color: #1f2328; }
+.pane.dark .readme { background: #0d1117; border-color: #30363d; }
+.readme p { margin: 0 0 14px; text-align: center; }
+.readme p:last-child { margin-bottom: 0; }
+.readme img { display: inline-block; vertical-align: middle; max-width: 100%; height: auto; border: 0; }
+.stage.light-only .pane.dark { display: none; }
+.stage.dark-only .pane.light { display: none; }
+@media (max-width: 1100px) { .stage { flex-direction: column; } }
+</style>
+</head>
+<body>
+<header class="bar">
+  <div>
+    <h1>Profile cards preview</h1>
+    <p>GitHub README width (860px) · light and dark · edit profile/config.json, then run <code>node profile/render.mjs</code></p>
+  </div>
+  <div class="controls" role="group" aria-label="Preview view">
+    <button type="button" data-view="both" aria-pressed="true">Both</button>
+    <button type="button" data-view="light" aria-pressed="false">Light</button>
+    <button type="button" data-view="dark" aria-pressed="false">Dark</button>
+  </div>
+</header>
+<main class="stage both" id="stage">
+  <section class="pane light" aria-label="Light mode preview">
+    <p class="pane-label">Light · prefers-color-scheme: light</p>
+    <div class="readme">
+<p>
+<img src="cards/header-light.svg" alt="JEET - Builder shipping KinFin Capital web and outreach systems. Based in Mumbai, India." width="100%">
+</p>
+
+<p>
+<img src="cards/about-light.svg" alt="About JEET as a git log, newest first: shipping Next.js site and contact routing for KinFin Capital; wiring Resend email dispatch and WhatsApp lead flow; configuring Squarespace DNS and Vercel deploys; starting the KinFin Capital build." width="100%">
+</p>
+
+<p>
+<img src="cards/stack-light.svg" alt="Stack: Next.js, TypeScript, JavaScript, Node.js, Git, GitHub, Resend, Vercel." width="100%">
+</p>
+
+<p>
+<img src="cards/stats-light.svg" alt="GitHub stats are awaiting GitHub token / sync. Run profile/fetch.mjs with GITHUB_TOKEN." width="49%">
+<img src="cards/languages-light.svg" alt="Languages are awaiting GitHub token / sync. Run profile/fetch.mjs with GITHUB_TOKEN." width="49%">
+</p>
+
+<p>
+<img src="cards/streak-light.svg" alt="Contribution calendar is awaiting GitHub token / sync. Run profile/fetch.mjs with GITHUB_TOKEN." width="100%">
+</p>
+
+<p>
+<img src="cards/projects-heading-light.svg" alt="Projects - selected builds from @brnwaallll" width="100%">
+</p>
+
+<p>
+<a href="https://github.com/brnwaallll/kinfincapital-v2" target="_blank" rel="noopener noreferrer"><img src="cards/project-1-kinfincapital-v2-light.svg" alt="kinfincapital-v2 - Next.js B2B site for KinFin Capital with Resend contact routing and WhatsApp lead forwarding. Language: TypeScript. Tags: nextjs, resend, vercel." width="49%"></a>
+</p>
+
+<p>
+<a href="https://instagram.com/YOUR-HANDLE" target="_blank" rel="noopener noreferrer"><img src="cards/link-1-instagram-light.svg" alt="Instagram" width="23%"></a>
+<a href="https://github.com/brnwaallll" target="_blank" rel="noopener noreferrer"><img src="cards/link-2-github-light.svg" alt="GitHub" width="23%"></a>
+<a href="https://linkedin.com/in/YOUR-HANDLE" target="_blank" rel="noopener noreferrer"><img src="cards/link-3-linkedin-light.svg" alt="LinkedIn" width="23%"></a>
+<a href="mailto:YOUR-EMAIL" target="_blank" rel="noopener noreferrer"><img src="cards/link-4-email-light.svg" alt="Email" width="23%"></a>
+</p>
+
+<p>
+<img src="cards/footer-light.svg" alt="$ git push origin main - bar of squares filling up - Everything up-to-date" width="100%">
+</p>
+    </div>
+  </section>
+  <section class="pane dark" aria-label="Dark mode preview">
+    <p class="pane-label">Dark · prefers-color-scheme: dark</p>
+    <div class="readme">
+<p>
+<img src="cards/header-dark.svg" alt="JEET - Builder shipping KinFin Capital web and outreach systems. Based in Mumbai, India." width="100%">
+</p>
+
+<p>
+<img src="cards/about-dark.svg" alt="About JEET as a git log, newest first: shipping Next.js site and contact routing for KinFin Capital; wiring Resend email dispatch and WhatsApp lead flow; configuring Squarespace DNS and Vercel deploys; starting the KinFin Capital build." width="100%">
+</p>
+
+<p>
+<img src="cards/stack-dark.svg" alt="Stack: Next.js, TypeScript, JavaScript, Node.js, Git, GitHub, Resend, Vercel." width="100%">
+</p>
+
+<p>
+<img src="cards/stats-dark.svg" alt="GitHub stats are awaiting GitHub token / sync. Run profile/fetch.mjs with GITHUB_TOKEN." width="49%">
+<img src="cards/languages-dark.svg" alt="Languages are awaiting GitHub token / sync. Run profile/fetch.mjs with GITHUB_TOKEN." width="49%">
+</p>
+
+<p>
+<img src="cards/streak-dark.svg" alt="Contribution calendar is awaiting GitHub token / sync. Run profile/fetch.mjs with GITHUB_TOKEN." width="100%">
+</p>
+
+<p>
+<img src="cards/projects-heading-dark.svg" alt="Projects - selected builds from @brnwaallll" width="100%">
+</p>
+
+<p>
+<a href="https://github.com/brnwaallll/kinfincapital-v2" target="_blank" rel="noopener noreferrer"><img src="cards/project-1-kinfincapital-v2-dark.svg" alt="kinfincapital-v2 - Next.js B2B site for KinFin Capital with Resend contact routing and WhatsApp lead forwarding. Language: TypeScript. Tags: nextjs, resend, vercel." width="49%"></a>
+</p>
+
+<p>
+<a href="https://instagram.com/YOUR-HANDLE" target="_blank" rel="noopener noreferrer"><img src="cards/link-1-instagram-dark.svg" alt="Instagram" width="23%"></a>
+<a href="https://github.com/brnwaallll" target="_blank" rel="noopener noreferrer"><img src="cards/link-2-github-dark.svg" alt="GitHub" width="23%"></a>
+<a href="https://linkedin.com/in/YOUR-HANDLE" target="_blank" rel="noopener noreferrer"><img src="cards/link-3-linkedin-dark.svg" alt="LinkedIn" width="23%"></a>
+<a href="mailto:YOUR-EMAIL" target="_blank" rel="noopener noreferrer"><img src="cards/link-4-email-dark.svg" alt="Email" width="23%"></a>
+</p>
+
+<p>
+<img src="cards/footer-dark.svg" alt="$ git push origin main - bar of squares filling up - Everything up-to-date" width="100%">
+</p>
+    </div>
+  </section>
+</main>
+<script>
+const stage = document.getElementById('stage');
+const buttons = [...document.querySelectorAll('.controls button')];
+function setView(view) {
+  stage.classList.toggle('light-only', view === 'light');
+  stage.classList.toggle('dark-only', view === 'dark');
+  for (const button of buttons) button.setAttribute('aria-pressed', String(button.dataset.view === view));
+}
+for (const button of buttons) button.addEventListener('click', () => setView(button.dataset.view));
+</script>
+</body>
+</html>

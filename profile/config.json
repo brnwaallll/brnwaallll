@@ -1,0 +1,70 @@
+{
+  "username": "brnwaallll",
+  "name": "JEET",
+  "role": "Builder shipping KinFin Capital web and outreach systems",
+  "location": "Mumbai, India",
+  "photo": "avatar.jpg",
+  "about": [
+    {
+      "text": "shipping Next.js site and contact routing for KinFin Capital",
+      "when": "now"
+    },
+    {
+      "text": "wiring Resend email dispatch and WhatsApp lead flow",
+      "when": "now"
+    },
+    {
+      "text": "configuring Squarespace DNS and Vercel deploys",
+      "when": "recently"
+    },
+    {
+      "text": "starting the KinFin Capital build",
+      "when": "first commit"
+    }
+  ],
+  "stack": [
+    "Next.js",
+    "TypeScript",
+    "JavaScript",
+    "Node.js",
+    "Git",
+    "GitHub",
+    "Resend",
+    "Vercel"
+  ],
+  "projects": [
+    {
+      "name": "kinfincapital-v2",
+      "url": "https://github.com/brnwaallll/kinfincapital-v2",
+      "description": "Next.js B2B site for KinFin Capital with Resend contact routing and WhatsApp lead forwarding",
+      "language": "TypeScript",
+      "tags": ["nextjs", "resend", "vercel"]
+    }
+  ],
+  "links": [
+    {
+      "label": "Instagram",
+      "url": "https://instagram.com/YOUR-HANDLE",
+      "icon": "instagram"
+    },
+    {
+      "label": "GitHub",
+      "url": "https://github.com/brnwaallll",
+      "icon": "github"
+    },
+    {
+      "label": "LinkedIn",
+      "url": "https://linkedin.com/in/YOUR-HANDLE",
+      "icon": "linkedin"
+    },
+    {
+      "label": "Email",
+      "url": "mailto:YOUR-EMAIL",
+      "icon": "gmail"
+    }
+  ],
+  "footer": {
+    "command": "git push origin main",
+    "done": "Everything up-to-date"
+  }
+}
