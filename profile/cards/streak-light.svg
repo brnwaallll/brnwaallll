@@ -72,8 +72,7 @@ text{font-family:'JBM','JetBrains Mono',ui-monospace,SFMono-Regular,Menlo,Consol
 .k64{animation-name:k64}@keyframes k64{0%,7.23%{opacity:0;transform:translateY(8px)}9.45%{opacity:1;transform:translateY(0px)}10.31%{opacity:1;transform:translateY(0px)}94.23%{opacity:1;transform:translateY(0px)}96.92%{opacity:0;transform:translateY(-2.8px)}100%{opacity:0;transform:translateY(-2.8px)}}]]></style>
 <rect x="1" y="1" width="1278" height="242" rx="23" fill="#F7F7F7" stroke="#DCDCE0" stroke-width="2"/>
 <text x="36" y="44" font-size="20" font-weight="700" fill="#111113" text-anchor="start">Contribution streak</text>
-<text x="36" y="84" font-size="11" font-weight="400" fill="#5C5C66" text-anchor="start">Dec</text>
-<text x="52" y="84" font-size="11" font-weight="400" fill="#5C5C66" text-anchor="start">Jan</text>
+<text x="36" y="84" font-size="11" font-weight="400" fill="#5C5C66" text-anchor="start">Jan</text>
 <text x="116" y="84" font-size="11" font-weight="400" fill="#5C5C66" text-anchor="start">Feb</text>
 <text x="180" y="84" font-size="11" font-weight="400" fill="#5C5C66" text-anchor="start">Mar</text>
 <text x="244" y="84" font-size="11" font-weight="400" fill="#5C5C66" text-anchor="start">Apr</text>
@@ -82,7 +81,7 @@ text{font-family:'JBM','JetBrains Mono',ui-monospace,SFMono-Regular,Menlo,Consol
 <text x="452" y="84" font-size="11" font-weight="400" fill="#5C5C66" text-anchor="start">Jul</text>
 <text x="532" y="84" font-size="11" font-weight="400" fill="#5C5C66" text-anchor="start">Aug</text>
 <text x="596" y="84" font-size="11" font-weight="400" fill="#5C5C66" text-anchor="start">Sep</text>
-<text x="676" y="84" font-size="11" font-weight="400" fill="#5C5C66" text-anchor="start">Oct</text>
+<text x="660" y="84" font-size="11" font-weight="400" fill="#5C5C66" text-anchor="start">Oct</text>
 <text x="740" y="84" font-size="11" font-weight="400" fill="#5C5C66" text-anchor="start">Nov</text>
 <text x="804" y="84" font-size="11" font-weight="400" fill="#5C5C66" text-anchor="start">Dec</text>
 <rect x="36" y="94" width="13" height="13" rx="3.5" fill="#EAEAEF" class="an k0"/>
@@ -294,8 +293,8 @@ text{font-family:'JBM','JetBrains Mono',ui-monospace,SFMono-Regular,Menlo,Consol
 <rect x="500" y="142" width="13" height="13" rx="3.5" fill="#EAEAEF" class="an k33"/>
 <rect x="500" y="158" width="13" height="13" rx="3.5" fill="#EAEAEF" class="an k34"/>
 <rect x="500" y="174" width="13" height="13" rx="3.5" fill="#EAEAEF" class="an k34"/>
-<rect x="500" y="190" width="13" height="13" rx="3.5" fill="#EAEAEF" class="an k35"/>
-<rect x="516" y="94" width="13" height="13" rx="3.5" fill="#52525B" class="an k32"/>
+<rect x="500" y="190" width="13" height="13" rx="3.5" fill="#52525B" class="an k35"/>
+<rect x="516" y="94" width="13" height="13" rx="3.5" fill="#EAEAEF" class="an k32"/>
 <rect x="516" y="110" width="13" height="13" rx="3.5" fill="#EAEAEF" class="an k33"/>
 <rect x="516" y="126" width="13" height="13" rx="3.5" fill="#EAEAEF" class="an k34"/>
 <rect x="516" y="142" width="13" height="13" rx="3.5" fill="#EAEAEF" class="an k34"/>
@@ -405,8 +404,8 @@ text{font-family:'JBM','JetBrains Mono',ui-monospace,SFMono-Regular,Menlo,Consol
 <rect x="756" y="126" width="13" height="13" rx="3.5" fill="#EAEAEF" class="an k50"/>
 <rect x="756" y="142" width="13" height="13" rx="3.5" fill="#EAEAEF" class="an k51"/>
 <rect x="756" y="158" width="13" height="13" rx="3.5" fill="#EAEAEF" class="an k51"/>
-<rect x="756" y="174" width="13" height="13" rx="3.5" fill="#EAEAEF" class="an k52"/>
-<rect x="756" y="190" width="13" height="13" rx="3.5" fill="#52525B" class="an k53"/>
+<rect x="756" y="174" width="13" height="13" rx="3.5" fill="#52525B" class="an k52"/>
+<rect x="756" y="190" width="13" height="13" rx="3.5" fill="#EAEAEF" class="an k53"/>
 <rect x="772" y="94" width="13" height="13" rx="3.5" fill="#EAEAEF" class="an k50"/>
 <rect x="772" y="110" width="13" height="13" rx="3.5" fill="#EAEAEF" class="an k51"/>
 <rect x="772" y="126" width="13" height="13" rx="3.5" fill="#EAEAEF" class="an k51"/>
@@ -437,9 +436,9 @@ text{font-family:'JBM','JetBrains Mono',ui-monospace,SFMono-Regular,Menlo,Consol
 <rect x="820" y="190" width="13" height="13" rx="3.5" fill="#EAEAEF" class="an k57"/>
 <rect x="836" y="94" width="13" height="13" rx="3.5" fill="#EAEAEF" class="an k54"/>
 <rect x="836" y="110" width="13" height="13" rx="3.5" fill="#EAEAEF" class="an k55"/>
-<rect x="836" y="126" width="13" height="13" rx="3.5" fill="#EAEAEF" class="an k56"/>
-<rect x="836" y="142" width="13" height="13" rx="3.5" fill="#27272A" class="an k56"/>
-<rect x="836" y="158" width="13" height="13" rx="3.5" fill="#52525B" class="an k57"/>
+<rect x="836" y="126" width="13" height="13" rx="3.5" fill="#27272A" class="an k56"/>
+<rect x="836" y="142" width="13" height="13" rx="3.5" fill="#52525B" class="an k56"/>
+<rect x="836" y="158" width="13" height="13" rx="3.5" fill="#EAEAEF" class="an k57"/>
 <rect x="836" y="174" width="13" height="13" rx="3.5" fill="#EAEAEF" class="an k58"/>
 <rect x="836" y="190" width="13" height="13" rx="3.5" fill="#EAEAEF" class="an k58"/>
 <rect x="852" y="94" width="13" height="13" rx="3.5" fill="#EAEAEF" class="an k56"/>
@@ -450,8 +449,8 @@ text{font-family:'JBM','JetBrains Mono',ui-monospace,SFMono-Regular,Menlo,Consol
 <rect x="852" y="174" width="13" height="13" rx="3.5" fill="#EAEAEF" class="an k59"/>
 <rect x="852" y="190" width="13" height="13" rx="3.5" fill="#EAEAEF" class="an k59"/>
 <rect x="868" y="94" width="13" height="13" rx="3.5" fill="#EAEAEF" class="an k57"/>
-<rect x="836" y="142" width="13" height="13" rx="3.5" fill="#27272A" class="an k60"/>
-<rect x="836" y="158" width="13" height="13" rx="3.5" fill="#27272A" class="an k61"/>
+<rect x="836" y="126" width="13" height="13" rx="3.5" fill="#27272A" class="an k60"/>
+<rect x="836" y="142" width="13" height="13" rx="3.5" fill="#27272A" class="an k61"/>
 <g class="an k62"><text x="900" y="114" font-size="11" font-weight="700" fill="#5C5C66" text-anchor="start" letter-spacing="0.7">CONTRIBUTIONS</text><text x="900" y="156" font-size="32" font-weight="700" fill="#111113" text-anchor="start">5</text><text x="900" y="180" font-size="11" font-weight="400" fill="#5C5C66" text-anchor="start">in the last year</text></g>
 <g class="an k63"><text x="1016" y="114" font-size="11" font-weight="700" fill="#5C5C66" text-anchor="start" letter-spacing="0.7">CURRENT STREAK</text><text x="1016" y="156" font-size="32" font-weight="700" fill="#111113" text-anchor="start">0</text><text x="1040.2" y="156" font-size="12" font-weight="400" fill="#5C5C66" text-anchor="start"> days</text><text x="1016" y="180" font-size="11" font-weight="400" fill="#5C5C66" text-anchor="start">no active streak</text></g>
 <g class="an k64"><text x="1132" y="114" font-size="11" font-weight="700" fill="#5C5C66" text-anchor="start" letter-spacing="0.7">LONGEST STREAK</text><text x="1132" y="156" font-size="32" font-weight="700" fill="#111113" text-anchor="start">2</text><text x="1156.2" y="156" font-size="12" font-weight="400" fill="#5C5C66" text-anchor="start"> days</text><text x="1132" y="180" font-size="11" font-weight="400" fill="#5C5C66" text-anchor="start">Dec 19 - Dec 20</text></g>
